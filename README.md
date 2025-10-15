@@ -1,6 +1,2 @@
-Home
-Appoinments
-Health Blog
-Reviews
-Sign Up
-Login
+# grihf-frontend_capstone_starter_code
+grihf-frontend_capstone_starter_code
